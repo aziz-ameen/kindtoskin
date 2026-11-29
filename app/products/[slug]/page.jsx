@@ -1,0 +1,4 @@
+import {catalog} from '../../../lib/catalog';
+import {notFound} from 'next/navigation';
+export const dynamic='force-dynamic';
+export default async function Detail({params}){const {slug}=await params;let data;try{data=await catalog()}catch{return <main><p>Catalogue unavailable.</p><a href="/">Kind to Skin</a></main>}const item=data.products.find(x=>x.slug===slug);if(!item)notFound();return <main><a href="/">Kind to Skin</a><h1>{item.name}</h1><p>{item.category}</p><p>{item.description}</p><h2>Scientific assessments</h2>{data.conditions.map(c=>{const r=data.ratings.find(r=>r.product_id===item.id&&r.condition_id===c.id);return <article key={c.id}><h3>{c.name}</h3><p>{r?r.score+'/100 · '+r.evidence_confidence:'Not yet assessed'}</p>{r&&<p>{r.explanation}</p>}</article>})}<p>No rating guarantees individual compatibility.</p></main>}
