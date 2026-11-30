@@ -3,186 +3,248 @@
     "brand": "pyunkang-yul",
     "product": "ATO Moisturizing Soothing Gel Lotion",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "pyunkang-yul-ato-moisturizing-soothing-gel-lotion",
+    "category": "Lotion"
   },
   {
     "brand": "eucerin",
     "product": "Advanced Repair Lotion",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "eucerin-advanced-repair-lotion",
+    "category": "Lotion"
   },
   {
     "brand": "svr",
     "product": "Sebiaclear Mat + Pores Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "svr-sebiaclear-mat-plus-pores-cream",
+    "category": "Cream"
   },
   {
     "brand": "bioderma",
     "product": "Sensibio AR+ Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "bioderma-sensibio-ar-plus-cream",
+    "category": "Cream"
   },
   {
     "brand": "mustela",
     "product": "Soothing Moisturizing Face Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "mustela-soothing-moisturizing-face-cream",
+    "category": "Cream"
   },
   {
     "brand": "vichy",
     "product": "Mineral 89 Fragrance Free Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "vichy-mineral-89-fragrance-free-cream",
+    "category": "Cream"
   },
   {
     "brand": "uriage",
     "product": "Cica Daily Repairing Gel-Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "uriage-cica-daily-repairing-gel-cream",
+    "category": "Gel"
   },
   {
     "brand": "eucerin",
     "product": "UreaRepair 10% Body Lotion",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "eucerin-urearepair-10-body-lotion",
+    "category": "Lotion"
   },
   {
     "brand": "aestura",
     "product": "Atobarrier 365 Body Lotion",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "aestura-atobarrier-365-body-lotion",
+    "category": "Lotion"
   },
   {
     "brand": "purito",
     "product": "Mighty Bamboo Panthenol Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "purito-mighty-bamboo-panthenol-cream",
+    "category": "Cream"
   },
   {
     "brand": "ducray",
     "product": "Kelual DS Soothing Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "ducray-kelual-ds-soothing-cream",
+    "category": "Cream"
   },
   {
     "brand": "uriage",
     "product": "Eau Thermale Water Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "uriage-eau-thermale-water-cream",
+    "category": "Cream"
   },
   {
     "brand": "svr",
     "product": "Sensifine AR Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "svr-sensifine-ar-cream",
+    "category": "Cream"
   },
   {
     "brand": "avene",
     "product": "Thermal Spring Water",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "avene-thermal-spring-water",
+    "category": "Facial Mist"
   },
   {
     "brand": "la-roche-posay",
     "product": "Anthelios UVMune 400 Invisible Fluid SPF50+",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "la-roche-posay-anthelios-uvmune-400-invisible-fluid-spf50-plus",
+    "category": "Sunscreen"
   },
   {
     "brand": "aestura",
     "product": "Atobarrier 365 Hydro Essence",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "aestura-atobarrier-365-hydro-essence",
+    "category": "Essence"
   },
   {
     "brand": "pyunkang-yul",
     "product": "Calming Moisture Barrier Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "pyunkang-yul-calming-moisture-barrier-cream",
+    "category": "Cream"
   },
   {
     "brand": "avene",
     "product": "Cicalfate+ Remodeling Scar Gel",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "avene-cicalfate-plus-remodeling-scar-gel",
+    "category": "Gel"
   },
   {
     "brand": "bioderma",
     "product": "Sebium Foaming Gel",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "bioderma-sebium-foaming-gel",
+    "category": "Cleanser"
   },
   {
     "brand": "uriage",
     "product": "Xemose C8+ Nourishing Face Care",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "uriage-xemose-c8-plus-nourishing-face-care",
+    "category": "Cream"
   },
   {
     "brand": "etude",
     "product": "SoonJung 10-Free Moist Emulsion",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "etude-soonjung-10-free-moist-emulsion",
+    "category": "Lotion"
   },
   {
     "brand": "simple",
     "product": "Micellar Cleansing Water Hydrate+",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "simple-micellar-cleansing-water-hydrate-plus",
+    "category": "Cleanser"
   },
   {
     "brand": "simple",
     "product": "Replenishing Rich Moisturiser",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "simple-replenishing-rich-moisturiser",
+    "category": "Cream"
   },
   {
     "brand": "eucerin",
     "product": "Oil Control Facial Sun Cream SPF50+",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "eucerin-oil-control-facial-sun-cream-spf50-plus",
+    "category": "Sunscreen"
   },
   {
     "brand": "eucerin",
     "product": "Oil Control Dry Touch Body Sun Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "eucerin-oil-control-dry-touch-body-sun-cream",
+    "category": "Sunscreen"
   },
   {
     "brand": "eucerin",
     "product": "Oil Control Daily Face Serum SPF50+",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "eucerin-oil-control-daily-face-serum-spf50-plus",
+    "category": "Sunscreen"
   },
   {
     "brand": "avene",
     "product": "Hydrance Rich Hydrating Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "avene-hydrance-rich-hydrating-cream",
+    "category": "Cream"
   },
   {
     "brand": "avene",
     "product": "Hydrance SPF30 Hydrating Cream",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "avene-hydrance-spf30-hydrating-cream",
+    "category": "Sunscreen"
   },
   {
     "brand": "la-roche-posay",
     "product": "Lipikar AP+Max Triple-Action Balm",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "la-roche-posay-lipikar-ap-plusmax-triple-action-balm",
+    "category": "Balm"
   },
   {
     "brand": "la-roche-posay",
     "product": "Toleriane Dermallergo Hydrating Serum",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "la-roche-posay-toleriane-dermallergo-hydrating-serum",
+    "category": "Serum"
   },
   {
     "brand": "avene",
     "product": "XeraCalm AD Lipid-Replenishing Balm",
     "published": false,
-    "identityVerified": false
+    "identityVerified": false,
+    "slug": "avene-xeracalm-ad-lipid-replenishing-balm",
+    "category": "Balm"
   }
 ]
