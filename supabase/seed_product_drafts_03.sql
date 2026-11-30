@@ -1,7 +1,5 @@
--- Draft candidates only. Does not publish or modify existing products.
-BEGIN;
-CREATE TEMP TABLE candidate_products_03 (brand_slug text, name text, slug text primary key, category text) ON COMMIT DROP;
-INSERT INTO candidate_products_03 VALUES
+-- Run the entire statement. No temporary tables. Existing products are unchanged.
+WITH candidates(brand_slug,name,slug,category) AS (VALUES
 ('pyunkang-yul','ATO Moisturizing Soothing Gel Lotion','pyunkang-yul-ato-moisturizing-soothing-gel-lotion','Lotion'),
 ('eucerin','Advanced Repair Lotion','eucerin-advanced-repair-lotion','Lotion'),
 ('svr','Sebiaclear Mat + Pores Cream','svr-sebiaclear-mat-plus-pores-cream','Cream'),
@@ -32,12 +30,14 @@ INSERT INTO candidate_products_03 VALUES
 ('avene','Hydrance SPF30 Hydrating Cream','avene-hydrance-spf30-hydrating-cream','Sunscreen'),
 ('la-roche-posay','Lipikar AP+Max Triple-Action Balm','la-roche-posay-lipikar-ap-plusmax-triple-action-balm','Balm'),
 ('la-roche-posay','Toleriane Dermallergo Hydrating Serum','la-roche-posay-toleriane-dermallergo-hydrating-serum','Serum'),
-('avene','XeraCalm AD Lipid-Replenishing Balm','avene-xeracalm-ad-lipid-replenishing-balm','Balm');
-DO $$ BEGIN
- IF EXISTS (SELECT 1 FROM candidate_products_03 c LEFT JOIN public.brands b ON b.slug=c.brand_slug WHERE b.id IS NULL) THEN RAISE EXCEPTION 'Missing candidate brand'; END IF;
- IF EXISTS (SELECT 1 FROM candidate_products_03 c JOIN public.products p ON p.slug=c.slug JOIN public.brands b ON b.id=p.brand_id WHERE b.slug<>c.brand_slug OR p.name<>c.name) THEN RAISE EXCEPTION 'Existing product slug conflicts with candidate'; END IF;
-END $$;
-INSERT INTO public.products (brand_id,name,slug,category,published)
-SELECT b.id,c.name,c.slug,c.category,false FROM candidate_products_03 c JOIN public.brands b ON b.slug=c.brand_slug ON CONFLICT (slug) DO NOTHING;
-SELECT count(*) AS candidate_products_present FROM candidate_products_03 c JOIN public.products p ON p.slug=c.slug;
-COMMIT;
+('avene','XeraCalm AD Lipid-Replenishing Balm','avene-xeracalm-ad-lipid-replenishing-balm','Balm')
+), inserted AS (
+ INSERT INTO public.products (brand_id,name,slug,category,published)
+ SELECT b.id,c.name,c.slug,c.category,false FROM candidates c JOIN public.brands b ON b.slug=c.brand_slug
+ ON CONFLICT (slug) DO NOTHING RETURNING slug
+)
+SELECT (SELECT count(*) FROM candidates) AS expected_candidates,
+ (SELECT count(*) FROM inserted) AS newly_inserted,
+ (SELECT count(*) FROM candidates c JOIN public.products p ON p.slug=c.slug JOIN public.brands b ON b.id=p.brand_id WHERE b.slug=c.brand_slug AND p.name=c.name) AS already_present,
+ (SELECT count(*) FROM candidates c LEFT JOIN public.brands b ON b.slug=c.brand_slug WHERE b.id IS NULL) AS missing_brands,
+ (SELECT count(*) FROM candidates c JOIN public.products p ON p.slug=c.slug JOIN public.brands b ON b.id=p.brand_id WHERE b.slug<>c.brand_slug OR p.name<>c.name) AS conflicting_products;
