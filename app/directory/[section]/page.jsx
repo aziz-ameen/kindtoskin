@@ -10,7 +10,7 @@ const extra={en:['Loading catalogue…','Catalogue unavailable. Please try again
 const normalize=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 export default function Home({params}){const {section}=use(params);
 const [lang,L]=useState('en'),[q,Q]=useState(''),[data,D]=useState(null),[error,E]=useState(false),[selected,S]=useState([]),[country,C]=useState(''),[category,K]=useState(''),[brandId,B]=useState(''),[fn,F]=useState(''),[ingredient,I]=useState('');
-const t=copy[lang],x=extra[lang];useEffect(()=>{document.documentElement.lang=lang},[lang]);useEffect(()=>{fetch('/api/catalog',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(D).catch(()=>E(true))},[]);
+const t=copy[lang],x=extra[lang];useEffect(()=>{const p=new URLSearchParams(window.location.search);Q(p.get('q')||'');K(p.get('category')||'')},[]);useEffect(()=>{document.documentElement.lang=lang},[lang]);useEffect(()=>{fetch('/api/catalog',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(D).catch(()=>E(true))},[]);
 const {brands=[],products=[],ingredients=[],ratings=[],conditions=[],links=[]}=data||{};
 const brand=p=>brands.find(b=>b.id===p.brand_id)?.name||'';
 const match=s=>normalize(s).includes(normalize(q));
