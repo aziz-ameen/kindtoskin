@@ -1,0 +1,754 @@
+[
+  {
+    "brand": "cerave",
+    "product": "Moisturizing Cream",
+    "sourceUrl": "https://www.ulta.com/p/moisturizing-cream-body-face-moisturizer-xlsImpprod3530069?sku=2234849",
+    "candidateSlug": "cerave-moisturizing-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "cetaphil",
+    "product": "Nourishing & Hydration Lotion",
+    "sourceUrl": "https://www.ulta.com/p/nourishing-hydration-lotion-pimprod2059910?sku=2662905",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "cetaphil",
+    "product": "Hydrating Moisturizing Cream",
+    "sourceUrl": "https://www.ulta.com/p/hydrating-moisturizing-cream-body-moisturizer-pimprod2028655?sku=2586929",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "etude",
+    "product": "SoonJung 2x Barrier Intensive Cream",
+    "sourceUrl": "https://www.iherb.com/r/etude-soonjung-2x-barrier-intensive-cream-2-02-fl-oz-60-ml/137304",
+    "candidateSlug": "etude-soonjung-2x-barrier-intensive-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "vanicream",
+    "product": "Daily Facial Moisturizer",
+    "sourceUrl": "https://www.iherb.com/r/vanicream-daily-facial-moisturizer-for-sensitive-skin-fragrance-free-3-fl-oz-89-ml/108535",
+    "candidateSlug": "vanicream-daily-facial-moisturizer",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "hada-labo",
+    "product": "Gokujyun Cream",
+    "sourceUrl": "https://www.iherb.com/r/hadalabo-gokujyun-cream-1-8-oz-50-g/132651",
+    "candidateSlug": "hada-labo-gokujyun-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "pyunkang-yul",
+    "product": "ATO Moisturizing Soothing Gel Lotion",
+    "sourceUrl": "https://www.iherb.com/r/pyunkang-yul-ato-moisturizing-soothing-gel-lotion-5-07-fl-oz-150-ml/122937",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Tolerance Control Skin Recovery Cream",
+    "sourceUrl": "https://www.ulta.com/p/tolerance-control-skin-recovery-cream-pimprod2026568?sku=2586855",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "aveeno",
+    "product": "Calm + Restore Oat Gel Moisturizer",
+    "sourceUrl": "https://www.ulta.com/p/calm-restore-oat-gel-moisturizer-pimprod2017659?sku=2570004",
+    "candidateSlug": "aveeno-calm-restore-oat-gel-moisturizer",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "la-roche-posay",
+    "product": "Toleriane Double Repair Face Moisturizer",
+    "sourceUrl": "https://www.ulta.com/p/toleriane-double-repair-face-moisturizer-with-niacinamide-xlsImpprod16011007?sku=2509730",
+    "candidateSlug": "la-roche-posay-toleriane-double-repair-face-moisturizer",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "eucerin",
+    "product": "Advanced Repair Lotion",
+    "sourceUrl": "https://nz.iherb.com/r/eucerin-advanced-repair-lotion-dry-to-very-dry-skin-fragrance-free-16-9-fl-oz-500-ml/59490",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "svr",
+    "product": "Sebiaclear Mat + Pores Cream",
+    "sourceUrl": "https://www.iherb.com/r/svr-sebiaclear-mat-pores-cream-1-4-fl-oz-40-ml/138433",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "purito",
+    "product": "Oat In Calming Gel Cream",
+    "sourceUrl": "https://www.iherb.com/r/purito-oat-in-calming-gel-cream-3-38-fl-oz-100-ml/115198",
+    "candidateSlug": "purito-oat-in-calming-gel-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "bioderma",
+    "product": "Sensibio AR+ Cream",
+    "sourceUrl": "https://www.ulta.com/brand/bioderma?category=skin-care%2Cmoisturizers%2Cface+moisturizer",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "the-ordinary",
+    "product": "Natural Moisturizing Factors + HA",
+    "sourceUrl": "https://www.ulta.com/p/natural-moisturizing-factors-hyaluronic-acid-daily-moisturizer-pimprod2007113?sku=2551163",
+    "candidateSlug": "the-ordinary-natural-moisturizing-factors-ha",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "aestura",
+    "product": "Atobarrier 365 Cream",
+    "sourceUrl": "https://www.yesstyle.com/en/aestura-ato-barrier-365-cream-80ml/info.html/pid.1128134342",
+    "candidateSlug": "atobarrier-365-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "illiyoon",
+    "product": "Ceramide Ato Concentrate Cream",
+    "sourceUrl": "https://www.yesstyle.com/en/illiyoon-ceramide-ato-concentrate-cream-230ml/info.html/pid.1134045493",
+    "candidateSlug": "ceramide-ato-concentrate-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "qv",
+    "product": "QV Cream",
+    "sourceUrl": "https://www.yesstyle.com/en/ego-qv-cream-250g/info.html/pid.1132215306",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "curel",
+    "product": "Intensive Moisture Facial Cream",
+    "sourceUrl": "https://www.yesstyle.com/en/kao-curel-intensive-moisture-care-moisture-facial-cream-40g/info.html/pid.1131567184",
+    "candidateSlug": "curel-intensive-moisture-facial-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "mustela",
+    "product": "Soothing Moisturizing Face Cream",
+    "sourceUrl": "https://www.iherb.com/r/mustela-soothing-moisturizing-face-cream-with-schisandra-fragrance-free-1-35-fl-oz-40-ml/116185",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "vichy",
+    "product": "Mineral 89 Fragrance Free Cream",
+    "sourceUrl": "https://www.ulta.com/p/mineral-89-fragrance-free-cream-pimprod2039914?sku=2613655",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "simple",
+    "product": "Hydrating Light Moisturiser",
+    "sourceUrl": "https://www.boots.com/simple-kind-to-skin-hydrating-light-moisturiser-125ml-10023879",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "ducray",
+    "product": "Dexyane MeD Repair Cream",
+    "sourceUrl": "https://www.easypara.com/ducray-dexyane-med-soothing-and-repair-cream-for-skins-prone-to-eczema-100ml.html",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "uriage",
+    "product": "Cica Daily Repairing Gel-Cream",
+    "sourceUrl": "https://www.lookfantastic.com/p/uriage-cica-daily-repairing-gel-cream-40ml/12954627/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "uriage",
+    "product": "Bariederm-Cica Cream Copper Zinc",
+    "sourceUrl": "https://www.lookfantastic.com/p/uriage-bariederm-cica-cream-with-copper-zinc-40ml/11835421/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "cerave",
+    "product": "Moisturising Cream",
+    "sourceUrl": "https://www.boots.com/cerave-moisturising-cream-pot-454g-10246704",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Cicalfate+ Protective Cream",
+    "sourceUrl": "https://www.boots.com/avene-cicalfate-plus-restroritive-cream-40ml-10275275",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "la-roche-posay",
+    "product": "Cicaplast Baume B5+",
+    "sourceUrl": "https://www.boots.com/la-roche-posay-cicaplast-baume-b5-soothing-repairing-balm-100ml-10149155",
+    "candidateSlug": "cicaplast-baume-b5-plus",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "bioderma",
+    "product": "Sensibio H2O",
+    "sourceUrl": "https://www.lookfantastic.com/p/bioderma-sensibio-h2o-cleansing-micellar-water-for-sensitive-skin-500ml/11450895/",
+    "candidateSlug": "sensibio-h2o",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "curel",
+    "product": "Intensive Moisture Facial Cream",
+    "sourceUrl": "https://www.boots.com/curel-intensive-moisture-facial-cream-40g-for-dry-sensitive-skin-10271127",
+    "candidateSlug": "curel-intensive-moisture-facial-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "curel",
+    "product": "Moisture Facial Milk",
+    "sourceUrl": "https://www.boots.com/curel-moisture-facial-milk-120ml-for-dry-sensitive-skin-10271126",
+    "candidateSlug": "curel-moisture-facial-milk",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "cetaphil",
+    "product": "Gentle Skin Cleanser",
+    "sourceUrl": "https://www.boots.com/cetaphil-gentle-skin-cleanser-236ml-10314958",
+    "candidateSlug": "cetaphil-gentle-skin-cleanser",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "eucerin",
+    "product": "UreaRepair 10% Body Lotion",
+    "sourceUrl": "https://www.boots.com/eucerin-10-urea-body-lotion-dry-skin-relief-250ml-10275730",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "simple",
+    "product": "Refreshing Facial Wash",
+    "sourceUrl": "https://www.boots.com/simple-kind-to-skin-refreshing-facial-wash-gel-150-ml-10001590",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "the-ordinary",
+    "product": "Squalane Cleanser",
+    "sourceUrl": "https://www.boots.com/the-ordinary-squalane-cleanser-150ml-10369162",
+    "candidateSlug": "the-ordinary-squalane-cleanser",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "aveeno",
+    "product": "Calm + Restore Cleanser",
+    "sourceUrl": "https://www.boots.com/aveeno-face-calm-and-restore-cleanser-200ml-10300777",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "vichy",
+    "product": "Mineral 89 Booster Serum",
+    "sourceUrl": "https://www.lookfantastic.com/p/vichy-mineral-89-hyaluronic-acid-booster-serum-50ml/11499284/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "vanicream",
+    "product": "Gentle Facial Cleanser",
+    "sourceUrl": "https://www.iherb.com/r/vanicream-gentle-facial-cleanser-for-sensitive-skin-fragrance-free-8-fl-oz-237-ml/108541",
+    "candidateSlug": "vanicream-gentle-facial-cleanser",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "mustela",
+    "product": "Stelatopia Emollient Face Cream",
+    "sourceUrl": "https://www.iherb.com/r/mustela-stelatopia-emollient-face-cream-eyelids-extremely-dry-skin-fragrance-free-1-35-fl-oz-40-ml/99751",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "aestura",
+    "product": "Atobarrier 365 Body Lotion",
+    "sourceUrl": "https://www.yesstyle.com/en/aestura-ato-barrier-365-body-lotion-400ml/info.html/pid.1114910079",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "illiyoon",
+    "product": "Ceramide Ato Lotion",
+    "sourceUrl": "https://www.yesstyle.com/en/illiyoon-ceramide-ato-lotion-350ml/info.html/pid.1035285685",
+    "candidateSlug": "illiyoon-ceramide-ato-lotion",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "hada-labo",
+    "product": "Gokujyun Premium Lotion",
+    "sourceUrl": "https://www.yesstyle.com/en/rohto-mentholatum-hada-labo-gokujyun-premium-lotion/info.html/pid.1122621936",
+    "candidateSlug": "hada-labo-gokujyun-premium-lotion",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "etude",
+    "product": "SoonJung Relief Toner",
+    "sourceUrl": "https://www.yesstyle.com/en/etude-soon-jung-ph-5-5-relief-toner-2023-version-350ml/info.html/pid.1121291905",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "purito",
+    "product": "Mighty Bamboo Panthenol Cream",
+    "sourceUrl": "https://www.yesstyle.com/en/purito-seoul-mighty-bamboo-panthenol-cream-100ml/info.html/pid.1129733663",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "pyunkang-yul",
+    "product": "Essence Toner",
+    "sourceUrl": "https://www.iherb.com/pr/pyunkang-yul-essence-toner-3-4-fl-oz-100-ml/80190",
+    "candidateSlug": "pyunkang-yul-essence-toner",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "qv",
+    "product": "Gentle Wash",
+    "sourceUrl": "https://www.amazon.com/QV-363-9168-Gentle-Wash-500ml/dp/B0085U7Y06",
+    "candidateSlug": "qv-gentle-wash",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "ducray",
+    "product": "Kelual DS Soothing Cream",
+    "sourceUrl": "https://www.easypara.com/squamo-reducing-anti-recurrence-soothing-cream-40ml-kelual-ds-ducray.html",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "purito",
+    "product": "Mighty Bamboo Panthenol Cream",
+    "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA240724704",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "uriage",
+    "product": "Eau Thermale Water Cream",
+    "sourceUrl": "https://www.lookfantastic.com/p/uriage-eau-thermale-water-cream-40ml/11401386/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "aestura",
+    "product": "Atobarrier 365 Face Lotion",
+    "sourceUrl": "https://www.sephora.com/product/atobarrier365-lightweight-face-lotion-with-ceramides-niacinamide-for-skin-moisture-barrier-repair-P515497",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "aestura",
+    "product": "Atobarrier 365 Cream",
+    "sourceUrl": "https://www.sephora.com/product/atobarrier365-cream-with-ceramides-niacinamide-for-skin-moisture-barrier-repair-P515494",
+    "candidateSlug": "atobarrier-365-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "the-ordinary",
+    "product": "Natural Moisturizing Factors + PhytoCeramides",
+    "sourceUrl": "https://www.sephora.com/product/the-ordinary-natural-moisturizing-factors-phytoceramides-moisture-rich-surface-hydration-P505136",
+    "candidateSlug": "the-ordinary-natural-moisturizing-factors-phytoceramides",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "the-ordinary",
+    "product": "Squalane Cleanser",
+    "sourceUrl": "https://www.sephora.com/product/the-ordinary-squalane-cleanser-P444718",
+    "candidateSlug": "the-ordinary-squalane-cleanser",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "the-ordinary",
+    "product": "Natural Moisturizing Factors + HA",
+    "sourceUrl": "https://www.sephora.com/product/the-ordinary-deciem-natural-moisturizing-factors-ha-P427414",
+    "candidateSlug": "the-ordinary-natural-moisturizing-factors-ha",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Cicalfate+ Protective Cream",
+    "sourceUrl": "https://www.dermstore.com/p/avene-cicalfate-restorative-protective-cream-for-very-sensitive-skin-40ml/12715476/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "svr",
+    "product": "Sensifine AR Cream",
+    "sourceUrl": "https://www.lookfantastic.com/p/svr-sensifine-ar-cooling-hydrating-rosacea-cream-intensive-soothing-anti-redness-moisturiser-40ml-balanced-skin/11643682/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "bioderma",
+    "product": "Atoderm Intensive Balm",
+    "sourceUrl": "https://www.boots.com/bioderma-atoderm-intensive-balm-200ml-10397124",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "cerave",
+    "product": "Hydrating Cleanser",
+    "sourceUrl": "https://www.boots.com/cerave-hydrating-cleanser-236ml-10246701",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Thermal Spring Water",
+    "sourceUrl": "https://www.boots.com/avene-thermal-spring-water-spray-for-sensitive-skin-300ml-10139903",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "la-roche-posay",
+    "product": "Anthelios UVMune 400 Invisible Fluid SPF50+",
+    "sourceUrl": "https://www.boots.com/la-roche-posay-anthelios-uvmune-400-invisible-fluid-spf50-50ml-10306562",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "vanicream",
+    "product": "Mineral Facial Moisturizer SPF30",
+    "sourceUrl": "https://www.ulta.com/p/facial-moisturizer-broad-spectrum-mineral-spf-30-pimprod2042402?sku=2619672",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "aestura",
+    "product": "Atobarrier 365 Hydro Essence",
+    "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA240624292",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "illiyoon",
+    "product": "Ceramide Ato Lotion",
+    "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA210911943",
+    "candidateSlug": "illiyoon-ceramide-ato-lotion",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "illiyoon",
+    "product": "Ceramide Ato Concentrate Cream",
+    "sourceUrl": "https://global.oliveyoung.com/product/detail?prdtNo=GA250127973",
+    "candidateSlug": "ceramide-ato-concentrate-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "qv",
+    "product": "Skin Lotion",
+    "sourceUrl": "https://www.chemistwarehouse.com.au/buy/4027/ego-qv-skin-lotion-250ml",
+    "candidateSlug": "qv-skin-lotion",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "svr",
+    "product": "Topialyse Baume Protect+",
+    "sourceUrl": "https://www.lookfantastic.com/p/svr-topialyse-baume-protect-soothing-48hr-hydrating-anti-itch-intensive-balm-for-very-dry-eczema-prone-skin-all-ages-400ml/13422442/",
+    "candidateSlug": "svr-topialyse-baume-protect",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "pyunkang-yul",
+    "product": "Calming Moisture Barrier Cream",
+    "sourceUrl": "https://www.yesstyle.com/en/pyunkang-yul-calming-moisture-barrier-cream-50ml/info.html/pid.1097776359",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Cicalfate+ Remodeling Scar Gel",
+    "sourceUrl": "https://www.boots.com/avene-cicalfateand-remodeling-scar-gel-40ml-10380640",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "curel",
+    "product": "Intensive Moisture Facial Cream",
+    "sourceUrl": "https://www.cosme.net/products/293354/",
+    "candidateSlug": "curel-intensive-moisture-facial-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "hada-labo",
+    "product": "Gokujyun Premium Lotion",
+    "sourceUrl": "https://www.cosme.net/products/10195288/",
+    "candidateSlug": "hada-labo-gokujyun-premium-lotion",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "hada-labo",
+    "product": "Gokujyun Hydrating Lotion",
+    "sourceUrl": "https://www.cosme.net/products/10195291/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "ducray",
+    "product": "Keracnyl Foaming Cleansing Gel",
+    "sourceUrl": "https://www.easypara.com/foaming-cleansing-face-gel-200ml-keracnyl-oily-skin-ducray.html",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "bioderma",
+    "product": "Atoderm Shower Oil",
+    "sourceUrl": "https://www.lookfantastic.com/p/bioderma-atoderm-shower-oil-33.8-oz/16209658/",
+    "candidateSlug": "bioderma-atoderm-shower-oil",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "bioderma",
+    "product": "Sebium Foaming Gel",
+    "sourceUrl": "https://www.lookfantastic.com/p/bioderma-sebium-foaming-gel-cleanser-face-wash-for-combination-oily-to-acne-prone-skin-200ml/11450890/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "uriage",
+    "product": "Xemose C8+ Nourishing Face Care",
+    "sourceUrl": "https://www.lookfantastic.com/p/uriage-xemose-c8-soothing-nourishing-face-care-40ml/11241912/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "uriage",
+    "product": "Xemose C8+ Lipid-Replenishing Cream",
+    "sourceUrl": "https://www.lookfantastic.com/p/uriage-xemose-c8-lipid-replenishing-anti-itch-cream-400ml/11835423/",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "etude",
+    "product": "SoonJung pH 6.5 Whip Cleanser",
+    "sourceUrl": "https://www.iherb.com/r/etude-soonjung-ph-6-5-whip-cleanser-5-07-fl-oz-150-ml/136294",
+    "candidateSlug": "etude-soonjung-ph-6-5-whip-cleanser",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "etude",
+    "product": "SoonJung 10-Free Moist Emulsion",
+    "sourceUrl": "https://www.iherb.com/r/etude-soonjung-10-free-moist-emulsion-4-39-fl-oz-130-ml/136293",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "simple",
+    "product": "Kind to Skin Micellar Cleansing Water",
+    "sourceUrl": "https://www.boots.com/simple-kind-to-skin-micellar-cleansing-water-400ml-10216780",
+    "candidateSlug": "simple-kind-to-skin-micellar-cleansing-water",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "mustela",
+    "product": "Hydra Bebe Body Lotion",
+    "sourceUrl": "https://www.boots.com/mustela-hydra-bebe-body-lotion-300-ml-10341471",
+    "candidateSlug": "mustela-hydra-bebe-body-lotion",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "mustela",
+    "product": "Hydra Bebe Facial Cream",
+    "sourceUrl": "https://www.boots.com/mustela-hydra-bebe-facial-cream-40-ml-10341470",
+    "candidateSlug": "mustela-hydra-bebe-facial-cream",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "simple",
+    "product": "Micellar Cleansing Water Hydrate+",
+    "sourceUrl": "https://www.boots.com/simple-micellar-cleansing-water-hydrateand-400ml-10233099",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "simple",
+    "product": "Replenishing Rich Moisturiser",
+    "sourceUrl": "https://www.boots.com/simple-kind-to-skin-replenishing-rich-moisturiser-125ml-10023880",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "eucerin",
+    "product": "Oil Control Facial Sun Cream SPF50+",
+    "sourceUrl": "https://www.boots.com/eucerin-sun-oil-control-face-protection-spf-50-10242719",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "eucerin",
+    "product": "Oil Control Dry Touch Body Sun Cream",
+    "sourceUrl": "https://www.boots.com/eucerin-sun-gel-cream-dry-touch-sensitive-protect-spf50plus-200ml--10276393",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "eucerin",
+    "product": "Oil Control Daily Face Serum SPF50+",
+    "sourceUrl": "https://www.boots.com/eucerin-sun-oil-control-ultra-light-daily-face-serum-spf50plus-30ml-10374421",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Hydrance Rich Hydrating Cream",
+    "sourceUrl": "https://www.boots.com/av%C3%A8ne-hydrance-rich-hydrating-cream-moisturiser-for-dehydrated-skin-40ml-10242627",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Hydrance SPF30 Hydrating Cream",
+    "sourceUrl": "https://www.boots.com/av%C3%A8ne-hydrance-spf30-rich-hydrating-cream-for-dehydrated-skin-10380100",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "la-roche-posay",
+    "product": "Lipikar AP+Max Triple-Action Balm",
+    "sourceUrl": "https://www.boots.com/la-roche-posay-lipikar-apandmax-triple-action-balm-for-ultra-dry-to-atopic-eczema-prone-skin-400ml-10369874",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "la-roche-posay",
+    "product": "Toleriane Dermallergo Soothing Cream",
+    "sourceUrl": "https://www.boots.com/la-roche-posay-dermallergo-soothing-cream-40ml-10302966",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "Cleanance Cleansing Gel",
+    "sourceUrl": "https://www.ulta.com/p/cleanance-cleansing-gel-pimprod2021596?sku=2586859",
+    "candidateSlug": "avene-cleanance-cleansing-gel",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "XeraCalm AD Cleansing Oil",
+    "sourceUrl": "https://www.boots.com/av%C3%A8ne-xeracalm-ad-lipid-replenishing-cleansing-oil-for-dry-itchy-skin-400ml-10171627",
+    "candidateSlug": "avene-xeracalm-a-d-cleansing-oil",
+    "status": "exact_name_candidate",
+    "identityVerified": false
+  },
+  {
+    "brand": "la-roche-posay",
+    "product": "Toleriane Dermallergo Hydrating Serum",
+    "sourceUrl": "https://www.boots.com/la-roche-posay-toleriane-ultra-dermallergo-hydrating-serum-for-sensitive-skin-30ml-10367935",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  },
+  {
+    "brand": "avene",
+    "product": "XeraCalm AD Lipid-Replenishing Balm",
+    "sourceUrl": "https://www.boots.com/avene-xeracalm-a-d-lipid-replenishing-balm-moisturiser-for-dry-itchy-skin-200ml-10380113",
+    "candidateSlug": null,
+    "status": "manual_match_required",
+    "identityVerified": false
+  }
+]
