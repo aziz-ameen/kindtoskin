@@ -31,3 +31,5 @@ button,input,select,textarea{font-family:inherit}
 h1,h2,h3,h4,h5,h6,.kiss-banner h1,.kiss-banner h2{font-weight:700 !important;}
 
 .language-options{display:grid;grid-template-columns:repeat(2,max-content);gap:4px 8px;align-items:center}.language-options button{border:0;background:transparent;color:#303b34;padding:3px 6px;font-size:.76rem;cursor:pointer;white-space:nowrap}.language-options button[aria-pressed=true]{background:#d8dfd4;border-radius:6px;font-weight:700}.condition-factors,.condition-reading{width:100%;text-align:left}.condition-factors h4,.condition-reading h4{margin:10px 0 2px}.condition-factors p{margin:0 0 8px;line-height:1.5}.condition-reading{font-size:.85rem;margin-top:auto}.condition-reading a{display:inline-block;margin:2px 0}
+
+.scanner-demo-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,64px);max-width:1100px;margin:24px auto}.scanner-demo-layout figure{width:100%}.scanner-demo-copy{text-align:left;line-height:1.7}.scanner-demo-copy h2{font-size:clamp(1.8rem,3vw,2.8rem);line-height:1.15}@media(max-width:700px){.scanner-demo-layout{grid-template-columns:1fr;gap:16px}}
