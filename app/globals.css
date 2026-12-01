@@ -26,3 +26,6 @@ header{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-be
 .kiss-banner{text-align:center;background:#e4e9df;color:#303b34;border-radius:20px;margin:24px 0;padding:40px 20px}.kiss-banner h1,.kiss-banner h2{font-family:'Cormorant Garamond','Noto Serif KR','Noto Serif JP',Georgia,serif;font-weight:400;letter-spacing:.16em;margin:12px 0}.kiss-banner h1{font-size:clamp(4rem,12vw,9rem)}.kiss-banner h2{font-size:2rem}.kiss-banner p{margin:12px 0}.kiss-page{padding:clamp(40px,9vw,110px) 20px}.kiss-disclosure{font-size:.85rem;max-width:480px;margin:32px auto 0!important}
 
 button,input,select,textarea{font-family:inherit}
+
+/* Consistent bold editorial headlines */
+h1,h2,h3,h4,h5,h6,.kiss-banner h1,.kiss-banner h2{font-weight:700 !important;}
