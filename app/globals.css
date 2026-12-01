@@ -29,3 +29,5 @@ button,input,select,textarea{font-family:inherit}
 
 /* Consistent bold editorial headlines */
 h1,h2,h3,h4,h5,h6,.kiss-banner h1,.kiss-banner h2{font-weight:700 !important;}
+
+.language-options{display:grid;grid-template-columns:repeat(2,max-content);gap:4px 8px;align-items:center}.language-options button{border:0;background:transparent;color:#303b34;padding:3px 6px;font-size:.76rem;cursor:pointer;white-space:nowrap}.language-options button[aria-pressed=true]{background:#d8dfd4;border-radius:6px;font-weight:700}.condition-factors,.condition-reading{width:100%;text-align:left}.condition-factors h4,.condition-reading h4{margin:10px 0 2px}.condition-factors p{margin:0 0 8px;line-height:1.5}.condition-reading{font-size:.85rem;margin-top:auto}.condition-reading a{display:inline-block;margin:2px 0}
