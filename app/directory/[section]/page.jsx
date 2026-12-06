@@ -1,5 +1,6 @@
 'use client';
 import {useState,useEffect,use} from 'react';
+import {notFound} from 'next/navigation';
 import {profiles,recognition,evidenceTypes,brandRatings,ratingWeights} from '../../../lib/brand-editorial';
 import IngredientAtlas from '../../../lib/ingredient-atlas';
 import {conditionTranslations} from '../../../lib/skin-condition-translations';
@@ -19,6 +20,7 @@ const normalize=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerC
 const groups=['Cleansers','Creams','Lotions','Sunscreens','Serums','Toners & Essences','Gels','Masks','Oils & Balms','Body Washes','Eye Care','Exfoliants','Hand & Foot Care','Facial Mists'];
 const group=p=>{const s=normalize(p.category+' '+p.name);if(/lip balm|lip treatment|lip mask|lip oil|lip care|shampoo|conditioner|hair |scalp/.test(s))return null;const rules=[['Sunscreens',/spf|sunscreen|sun protection/],['Eye Care',/eye cream|eye care|eye serum/],['Hand & Foot Care',/hand cream|foot cream|hand care|foot care/],['Body Washes',/body wash|shower|gentle wash/],['Cleansers',/cleanser|cleansing|face wash|micellar|facial wash/],['Exfoliants',/exfoliant|scrub|peeling/],['Facial Mists',/mist|thermal spring water|thermal water/],['Toners & Essences',/toner|essence/],['Serums',/serum/],['Masks',/mask/],['Oils & Balms',/oil|balm|baume|ointment/],['Lotions',/lotion|milk|emulsion/],['Gels',/gel/],['Creams',/cream|moisturi[sz]er/]];return rules.find(([k,re])=>re.test(s))?.[0]||'Other';};
 export default function Home({params}){const {section}=use(params);
+if (!['products','brands','ingredients','conditions','earth','app'].includes(section)) notFound();
 const [lang,L]=useState('en'),[q,Q]=useState(''),[data,D]=useState(null),[error,E]=useState(false),[selected,S]=useState([]),[country,C]=useState(''),[category,K]=useState(''),[brandId,B]=useState(''),[fn,F]=useState(''),[ingredient,I]=useState(''),[specialty,SP]=useState(''),[evidence,EV]=useState('');
 const t=copy[lang],x=extra[lang];useEffect(()=>{const p=new URLSearchParams(window.location.search);Q(p.get('q')||'');K(p.get('category')||'')},[]);useEffect(()=>{document.documentElement.lang=lang},[lang]);useEffect(()=>{fetch('/api/catalog',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(D).catch(()=>E(true))},[]);
 const {brands=[],products=[],ingredients=[],ratings=[],conditions=[],links=[]}=data||{};
